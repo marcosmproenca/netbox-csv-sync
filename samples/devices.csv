@@ -1,0 +1,9 @@
+name,site,role,device_type,ip,group,status,tags
+sw-core-01,dc-sp1,core-switch,nexus-93180yc-fx,10.20.1.1/24,network_core,active,core;prod
+sw-core-02,dc-sp1,core-switch,nexus-93180yc-fx,10.20.1.2/24,network_core,active,core;prod
+sw-access-01,dc-sp1,access-switch,catalyst-9200l-48p,10.20.1.11/24,network_access,active,access;prod
+fw-edge-01,dc-sp1,firewall,fortigate-100f,198.51.100.10/29,network_edge,active,edge;dmz
+rtr-wan-01,br-rj1,router,isr-4331,198.51.100.18/30,network_edge,active,wan;branch
+srv-app-01,dc-sp1,app-server,poweredge-r650,10.20.10.21/24,app_servers,active,linux;prod
+srv-db-01,dc-sp1,db-server,poweredge-r750,10.20.10.31/24,,active,postgres;prod
+srv-lab-01,lab-sp1,lab-server,proliant-dl360-gen10,10.20.99.10/24,lab,planned,testing
